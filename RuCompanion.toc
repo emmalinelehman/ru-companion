@@ -1,0 +1,6 @@
+## Interface: 16001
+## Title: Ru Companion
+## Notes: A blue merle sidekick for Wyatt. Type /ru help for commands.
+## Version: 2.0.1
+## SavedVariablesPerCharacter: RuCompanionDB
+main.lua
